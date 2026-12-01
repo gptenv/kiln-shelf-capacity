@@ -1,0 +1,49 @@
+{
+  "request": {
+    "shelves": [
+      {
+        "id": "top",
+        "area_cm2": 100,
+        "grams": 50
+      },
+      {
+        "id": "low",
+        "area_cm2": 120,
+        "grams": 90
+      }
+    ],
+    "items": [
+      {
+        "id": "vase",
+        "area_cm2": 30,
+        "grams": 70
+      },
+      {
+        "id": "cup",
+        "area_cm2": 50,
+        "grams": 10
+      }
+    ]
+  },
+  "result": {
+    "shelves": [
+      {
+        "id": "top",
+        "items": [
+          "cup"
+        ],
+        "remaining_area_cm2": 50,
+        "remaining_grams": 40
+      },
+      {
+        "id": "low",
+        "items": [
+          "vase"
+        ],
+        "remaining_area_cm2": 90,
+        "remaining_grams": 20
+      }
+    ],
+    "unplaced": []
+  }
+}
